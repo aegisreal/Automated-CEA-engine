@@ -3,7 +3,7 @@
 Ranks public health interventions by cost per DALY averted and benchmarks against the WHO threshold (<3x GDP per capita) to recommend cost-effective investments.
 
 ## Overview
-This repository is **Project 4** in an AI-for-Health/Financing portfolio. It is a self-contained, runnable Python implementation using **simulated data** to demonstrate the approach end-to-end. Swap the synthetic data generator for your own dataset (real claims, enrollments, or budgets) to plug into a real deployment.
+This repository is a part of my AI for Health Financing portfolio. It is a self-contained, runnable Python implementation using **simulated data** to demonstrate the approach end-to-end. Swap the synthetic data generator for your own dataset (real claims, enrollments, or budgets) to plug into a real deployment.
 
 ## Getting started
 ```bash
